@@ -10,10 +10,9 @@ the device, then opens a sourced story, timeline, gallery and narration for the
 one you pick. Browse the map from home, follow self-guided walks, and keep a
 private visit journal.
 
-**Status:** version 1.2.1 is [live on the App Store](https://apps.apple.com/us/app/lore-ar-city-history-guide/id6788171860)
-(released November 21, 2026); [v1.2.1](https://github.com/erickdronski/lore-ios/releases/tag/v1.2.1)
-identifies its exact source. `main` contains later maintenance work. See the
-[changelog](CHANGELOG.md) for App Store and TestFlight milestones.
+Lore 1.3 shipped on November 27, 2026 and is available on the
+[U.S. App Store](https://apps.apple.com/us/app/lore-ar-city-history-guide/id6788171860).
+The [changelog](CHANGELOG.md) records App Store releases and TestFlight milestones.
 
 This repository contains the iOS client; the backend is maintained separately.
 

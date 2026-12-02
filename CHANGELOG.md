@@ -3,6 +3,13 @@
 App Store releases are listed separately from work that has reached TestFlight. Dates below describe the product milestone, not the date a GitHub
 release entry was published.
 
+## 1.3 — 2026-11-27 · App Store
+
+Lore now opens on a map. Explore nearby landmarks or pick one of the 29 included
+cities. Book-shaped pins identify stories to read or listen to. The bundled
+landmarks, stories and self-guided walks are available offline. See the
+[U.S. App Store version history](https://apps.apple.com/us/app/lore-ar-city-history-guide/id6788171860).
+
 ## [1.2.1] — 2026-11-21 · App Store
 
 Version **1.2.1 (build 50)** shipped on the
@@ -97,5 +104,6 @@ July 24, 2026; it is an engineering milestone, separate from the July 25
 App Store launch.
 
 [Unreleased]: https://github.com/erickdronski/lore-ios/compare/v1.2...HEAD
+[1.2.1]: https://github.com/erickdronski/lore-ios/releases/tag/v1.2.1
 [1.2]: https://github.com/erickdronski/lore-ios/releases/tag/v1.2
 [1.0.0-beta.1]: https://github.com/erickdronski/lore-ios/releases/tag/v1.0.0-beta.1
